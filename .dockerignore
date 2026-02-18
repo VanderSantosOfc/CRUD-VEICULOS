@@ -1,0 +1,20 @@
+# Dependências locais (Devem ser instaladas dentro do container)
+**/node_modules
+node_modules
+
+# Arquivos de segredos (Vital para segurança)
+.env
+
+# Git
+.git
+.gitignore
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db
+
+# Docker (O próprio Dockerfile e configs não precisam estar dentro da imagem)
+Dockerfile
+docker-compose.yml
+.dockerignore

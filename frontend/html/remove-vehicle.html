@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Veículo</title>
+    <link rel="stylesheet" href="../css/remove-vehicle.css">
+    <script src="../javascript/remove-vehicle.js" defer></script>
+</head>
+<body>
+    <header class="header-container">
+        <img src="../assest/logo-growdev.png" alt="logo-da-growdev">
+    </header>
+    <main class="container-removeVehicle">
+        <section id="vehicle" class="vehicle">
+            <h1>Remover Veículo</h1>
+            <p>Insira a placa do veículo a ser removido</p>
+            <form action="">
+                <label for="plate-search">Placa</label>
+                <input type="text" name="plate-search" id="plate-search" placeholder="placa do veículo" required>
+                
+                <button type="submit" id="btn-query-remove" class="btn-remove">Consultar</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer-container">
+        <small>Growdev Car Rental <span id="ano"></span></small>
+    </footer>
+
+
+    <!-- modal -->
+      <section id="container-modal-vehicle" class="container-modal-vehicle">
+            <div class="modal-vehicle">
+                    <h1>Remover Veículo</h1>
+                    <p>Confira as informações do veículo a ser removido</p>
+                <div class="vehicle-details">
+                        <form action="">
+                            <p><strong>Id:</strong> <span id="txt-id"></span></p>
+                            <p><strong>Placa:</strong> <span id="txt-plate"></span></p>
+                            <p><strong>Marca:</strong> <span id="txt-brand"></span></p>
+                            <p><strong>Modelo:</strong> <span id="txt-model"></span></p>
+                            <p><strong>Ano:</strong> <span id="txt-model-year"></span></p>
+                            <p><strong>Cor:</strong> <span id="txt-vehicle-color"></span></p>
+
+                            <input type="hidden" name="id-query" id="id-query">
+                            <input type="hidden" name="hidden-plate" id="hidden-plate">
+                            <input type="hidden" name="brand" id="brand">
+                            <input type="hidden" name="model" id="model">
+                            <input type="hidden" name="model-year" id="model-year">
+                            <input type="hidden" name="vehicle-color" id="vehicle-color">
+
+                            <div id="btn-remove">
+                                <button type="submit" id="btn-remove-vehicle" class="btn-remove">Remover</button>
+                                <button id="btn-cancel-remove" class="btn-remove">Cancelar</button>
+                            </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+</body>
+</html>

@@ -1,0 +1,249 @@
+:root{
+    --body: #f6f6f6;
+    --h1: #333;
+    --p:#444;
+    --tema:#f29043;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-container{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    border-bottom: 1px solid #ccc;
+}
+
+img{
+    padding: 10px 0px  10px 15px;
+}
+
+.container-alterVehicle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    background-color: var(--body);
+}
+
+.vehicle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 90%;
+    max-width: 50%;
+    margin-top: 0;
+}
+
+.vehicle h1, p{
+    padding-right: 60px;
+}
+
+.vehicle form{
+    display: flex;
+    align-items: center;
+    margin-top: 2rem;
+    gap: 20px;
+}
+
+.vehicle input{
+    width: 400px;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: .5rem;
+}
+
+.btn-alter{
+    padding: 10px 25px;
+    border-radius: .5rem;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px #ddd;
+    font-weight: 600;
+}
+
+.btn-alter:hover{
+    background-color: #ccc;
+}
+
+.footer-container{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #ccc;
+}
+
+/* modal 1 */
+
+.container-modal-vehicle{
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    background-color:#00000099 ;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-vehicle{
+    padding: 50px;
+    border: 1px solid #ccc;
+    border-radius: .5rem;
+    background-color: #fff;
+}
+
+.modal-vehicle > p{
+    margin-bottom: 2rem;
+}
+
+.vehicle-details form{
+    display: grid;
+    gap: 25px;
+    background-color: #fff;
+}
+
+form p{
+    margin: 10px 0;
+}
+
+#id-btn-alter{
+    display: flex;
+    margin-top: 15px;
+    gap: 80px;
+}
+
+.class-btn-alter{
+    padding: 10px 25px;
+    border-radius: .5rem;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px #ddd;
+    font-weight: 600;
+}
+
+.class-btn-alter:hover{
+    background-color: #ccc;
+}
+
+.modal-vehicle .close-modal{
+    position: absolute;
+    top: 45px;
+    left: 975px;
+    color:black;
+    border: 1px solid red;
+    padding: 1px 7px;
+    font-weight: 600;
+    font-size: 1.3rem;
+    border-radius: .4rem;
+    cursor: pointer;
+}
+
+.close-modal:hover{
+    color:#fff;
+    background-color: red; 
+}
+
+/* modal 2 */
+
+.modal-alter-vehicle{
+    display: none;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    z-index: 1010;
+    top: 0;
+    left: 0;
+    background-color: #ecf6f5;
+    align-items: center;
+    justify-content: center;
+}
+
+#alter-vehicle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+}
+
+#alter-vehicle h1,
+#alter-vehicle p{
+    padding: 0;
+}
+
+#form-alter-info form{
+    display: grid;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: .5rem;
+    background-color: #fff;
+    padding: 40px;
+    gap: 10px;
+}
+
+#form-alter-info form label{
+    margin:5px 0 0;
+}
+
+#form-alter-info form input{
+    width: 400px;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: .5rem;
+    background-color: #f8f7f7;
+}
+
+#btn-save{
+    padding: 10px 25px;
+    border-radius: .5rem;
+    background-color: #c8d8f4;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px #ddd;
+    font-weight: 600;
+}
+
+#btn-save:hover{
+    background-color: #98c3e7;
+}
+
+.close-modal{
+    position: relative;
+    top: 45px;
+    left: 200px;
+    color: black;
+    border: 1px solid red;
+    padding: 1px 7px;
+    font-weight: 600;
+    font-size: 1.3rem;
+    border-radius: .4rem;
+    cursor: pointer;
+}
+
+.close-modal:hover{
+    color:#fff;
+    background-color: red; 
+}

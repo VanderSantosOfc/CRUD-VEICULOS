@@ -1,0 +1,18 @@
+# Dependências (Backend)
+backend/node_modules/
+
+# Variáveis de Ambiente e Segredos
+backend/.env
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE (Opcional, mas recomendado)
+.vscode/

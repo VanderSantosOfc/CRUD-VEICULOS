@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultar veículo</title>
+    <link rel="stylesheet" href="../css/query-vehicle.css">
+    <script src="../javascript/query-vehicle.js" defer></script>
+</head>
+<body>
+     <header class="header-container">
+        <img src="../assest/logo-growdev.png" alt="logo-da-growdev">
+    </header>
+    <main class="container-addVehicle">
+        <section id="vehicle" class="vehicle">
+            <h1>Consultar Veículo</h1>
+            <p>Informe a marca do veículo ou Selecione todas as marcas</p>
+            <div id="choose-brand">
+                <label for="brand">Qual a marca do veículo</label>
+                <input type="text" name="brand" id="brand" placeholder="marca do veículo" required autocomplete="off" disabled>
+                <button type="button" id="btn-query" class="btn-query-car">Consultar</button>
+            </div>
+            <div class="check-vehicle">
+                <label for="check-all-brand">Todos as Marcas</label>
+                <input type="checkbox" name="filter-brand" id="check-all-brand" checked>
+            </div>
+            <div id="list-vehicle">
+                <table id="table-body">
+                    <thead class="table-model-vehicle">
+                       <tr>
+                        <th>Placa</th>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th>Ano</th>
+                        <th>Cor</th>
+                        <th>Preço</th>
+                       </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                </table>
+            </div>     
+        </section>
+    </main>
+    <footer class="footer-container">
+        <small>Growdev Car Rental <span id="ano"></span></small>
+    </footer>
+</body>
+</html>

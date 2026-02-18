@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alterar Veículo</title>
+    <link rel="stylesheet" href="../css/alter-vehicle.css">
+    <script src="../javascript/alter-vehicle.js" defer></script>
+</head>
+<body>
+    <header class="header-container">
+        <img src="../assest/logo-growdev.png" alt="logo-da-growdev">
+    </header>
+    <main class="container-alterVehicle">
+        <section id="vehicle" class="vehicle">
+            <h1>Alterar Veículo</h1>
+            <p>Insira a placa do veículo a ser alterado</p>
+            <form action="">
+                <label for="plate-search">Placa</label>
+                <input type="text" name="plate-search" id="plate-search" placeholder="placa do veículo" required>
+                
+                <button type="submit" id="btn-query-alter" class="btn-alter">Consultar</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer-container">
+        <small>Growdev Car Rental <span id="ano"></span></small>
+    </footer>
+
+    <!-- modal 1 -->
+     <section id="container-modal-vehicle" class="container-modal-vehicle">
+            <div class="modal-vehicle">
+                    <h1>Alterar Veículo</h1>
+                    <p>Confira as informações do veículo a ser alterado</p>
+                    <span id="close-modal1" class="close-modal">&times;</span>
+                <div class="vehicle-details">
+                        <form action="">
+                            <p><strong>Id:</strong> <span id="txt-id"></span></p>
+                            <p><strong>Placa:</strong> <span id="txt-plate"></span></p>
+                            <p><strong>Marca:</strong> <span id="txt-brand"></span></p>
+                            <p><strong>Modelo:</strong> <span id="txt-model"></span></p>
+                            <p><strong>Ano:</strong> <span id="txt-model-year"></span></p>
+                            <p><strong>Cor:</strong> <span id="txt-vehicle-color"></span></p>
+                            <p><strong>Preço:</strong> <span id="txt-vehicle-price"></span></p>
+
+                            <input type="hidden" name="id-query" id="id-query">
+                            <input type="hidden" name="hidden-plate" id="hidden-plate">
+                            <input type="hidden" name="brand" id="brand">
+                            <input type="hidden" name="model" id="model">
+                            <input type="hidden" name="model-year" id="model-year">
+                            <input type="hidden" name="vehicle-color" id="vehicle-color">
+                            <input type="hidden" name="vehicle-preice" id="vehicle-prece">
+
+                            <div id="id-btn-alter">
+                                <button type="button" id="btn-alter-vehicle" class="class-btn-alter">Alterar</button>
+                                <button id="btn-cancel-alter" class="class-btn-alter">Cancelar</button>
+                            </div>
+                        </form>
+                </div>
+            </div>
+        </section>
+
+    <!-- modal 2 -->
+        <section id="modal-alter-vehicle" class="modal-alter-vehicle">
+            <div id="alter-vehicle">
+                <h1>Alterar Veículo</h1>
+                <p>Insira abaixo as informações a ser alterada</p>
+                <span id="close-modal2" class="close-modal">&times;</span>
+                <div id="form-alter-info">
+                    <form action="">
+                        <label for="change-brand">Marca</label>
+                        <input type="text" name="change-brand" id="change-brand" placeholder="marca do veículo" required>
+                        <label for="change-model">Modelo</label>
+                        <input type="text" name="change-model" id="change-model" placeholder="modelo do veículo" required>
+                        <label for="change-model-year">Ano</label>
+                        <input type="text" name="change-model-year" id="change-model-year" placeholder="ano do veículo" required>
+                        <label for="color-vehicle">Cor</label>
+                        <input type="text" name="color-vehicle" id="color-vehicle" placeholder="cor do veículo" required>
+                        <label for="price-vehicle">Preço</label>
+                        <input type="text" name="price-vehicle" id="price-vehicle" placeholder="preço do veículo" required>
+                        <div id="btn-save-changes">
+                            <button type="submit" id="btn-save">Salvar Alterações</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+</body>
+</html>

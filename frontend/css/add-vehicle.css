@@ -1,0 +1,95 @@
+:root{
+    --body: #f6f6f6;
+    --h1: #3333;
+    --p:#444;
+    --tema:#f29043;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-container{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    border-bottom: 1px solid #ccc;
+    position: relative;
+    z-index: 10;
+}
+
+img{
+    padding: 10px 0px  10px 15px;
+}
+
+.container-addVehicle{
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--body);
+    flex: 1;
+}
+
+.vehicle{
+    width: 90%;
+    max-width: 50%;
+    margin: 0 auto;
+}
+
+p{
+    margin-bottom: 1rem;
+}
+
+.vehicle form{
+    display: grid;
+    grid-template-columns: 100px 1fr; 
+    align-items: center;
+    gap: 20px; 
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 40px 50px;
+    border-radius: .8rem;
+}
+
+input{
+    padding: 10px 20px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background-color: var(--body);
+}
+
+#btn-add{
+    padding: 10px 10px;
+    font-weight: 600;
+    border-radius: .5rem;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px #ccc;
+}
+
+#btn-add:hover{
+    background-color: #dad8d8;
+    box-shadow:none;
+}
+
+.footer-container{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #ccc;
+}

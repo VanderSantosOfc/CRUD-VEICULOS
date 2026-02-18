@@ -1,0 +1,130 @@
+:root{
+    --body: #f6f6f6;
+    --h1: #3333;
+    --p:#444;
+    --tema:#f29043;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-container{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    border-bottom: 1px solid #ccc;
+}
+
+img{
+    padding: 10px 0px  10px 15px;
+}
+
+.container-addVehicle{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex: 1;
+    background-color: var(--body);
+}
+
+.vehicle{
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    margin-top: 2rem;
+    flex-direction: column;
+}
+
+.check-vehicle input[type="checkbox"]{
+    width: auto;
+    margin-left: 80px;
+}
+
+.check-vehicle label{
+    color: blue;
+}
+
+.check-vehicle{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-direction: row-reverse;
+    margin: 0 0 15px;
+}
+
+
+
+
+#choose-brand{
+    margin: 12px  0;
+    padding: 0 0 2rem;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+input{
+    padding: 10px 20px;
+    width: 400px;
+    border: 1px solid #ccc;
+    border-radius: .5rem;
+}
+
+.btn-query-car{
+    padding: 10px 25px;
+    border-radius: .5rem;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px #ddd;
+    font-weight: 600;
+}
+
+.btn-query-car:hover{
+    background-color: #ccc;
+}
+
+table{
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+#list-vehicle{
+    overflow-x: auto;
+}
+
+th,td{
+    text-align: center;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.footer-container{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #ccc;
+}

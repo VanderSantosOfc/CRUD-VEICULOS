@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Veículo</title>
+    <link rel="stylesheet" href="../css/add-vehicle.css">
+    <script src="../javascript/add-vehicle.js" defer></script>
+</head>
+<body>
+    <header class="header-container">
+        <img src="../assest/logo-growdev.png" alt="logo-da-growdev">
+    </header>
+    <main class="container-addVehicle">
+        <section id="vehicle" class="vehicle">
+            <h1>Cadastrar Veículo</h1>
+            <p>Preencha o formulário com as informações do veículo</p>
+            <form action="">
+                <label for="plate">Placa</label>
+                <input type="text" name="plate" id="plate" placeholder="placa do veículo">
+                <label for="brand">Marca</label>
+                <input type="text" name="brand" id="brand" placeholder="marca do veículo" required>
+                <label for="model">Modelo</label>
+                <input type="text" name="model" id="model" placeholder="modelo do veículo" required>
+                <label for="model-year">Ano</label>
+                <input type="text" name="model-year" id="model-year" placeholder="ano do veículo" required>
+                <label for="color-vehicle">Cor</label>
+                <input type="text" name="color-vehicle" id="color-vehicle" placeholder="cor do veículo">
+                <label for="price-vehicle">Preço</label>
+                <input type="text" name="price-vehicle" id="price-vehicle" placeholder=" preço do veículo" >
+                <button type="submit" id="btn-add">Cadastrar</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer-container">
+        <small>Growdev Car Rental <span id="ano"></span></small>
+    </footer>
+</body>
+</html>
